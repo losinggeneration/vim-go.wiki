@@ -1,0 +1,3 @@
+While there's already an option `g:go_metalinter_command` it doesn't take into account enabled linters from the `g:go_metalinter_enabled` or `g:go_metalinter_autosave_enabled` options. However, the `g:go_metalinter_deadline` option is still respected. 
+
+My proposal is to add an option that is an array of arguments that are passed onto gometalinter after the command has been built up. This allows the all arguments to be exposed without having to provide specific options for each or relying on using `g:go_metalinter_command`
